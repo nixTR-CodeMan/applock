@@ -1,0 +1,26 @@
+{
+  "devices": [
+    { "id": 1, "name": "DESKTOP-HR01", "status": "protected", "os": "Windows 11", "lastSeen": "2 min ago", "blockedToday": 3, "policyId": 1 },
+    { "id": 2, "name": "LAPTOP-SALES04", "status": "learning", "os": "Windows 10", "lastSeen": "5 min ago", "blockedToday": 0, "policyId": 3 },
+    { "id": 3, "name": "WORKSTATION-DEV", "status": "protected", "os": "Windows 11", "lastSeen": "1 min ago", "blockedToday": 12, "policyId": 2 },
+    { "id": 4, "name": "DESKTOP-FIN02", "status": "offline", "os": "Windows 10", "lastSeen": "2 hours ago", "blockedToday": 0, "policyId": 1 },
+    { "id": 5, "name": "LAPTOP-EXEC01", "status": "protected", "os": "Windows 11", "lastSeen": "Just now", "blockedToday": 1, "policyId": 1 }
+  ],
+  "policies": [
+    { "id": 1, "name": "Default - Block Unknown", "devices": 3, "mode": "Enforce", "rules": 156 },
+    { "id": 2, "name": "Developer Workstations", "devices": 1, "mode": "Enforce", "rules": 89 },
+    { "id": 3, "name": "Learning Mode - New Devices", "devices": 1, "mode": "Learning", "rules": 0 }
+  ],
+  "events": [
+    { "id": 1, "time": "19:42", "device": "WORKSTATION-DEV", "app": "cryptominer.exe", "action": "Blocked", "hash": "a3f2...8d91" },
+    { "id": 2, "time": "19:38", "device": "DESKTOP-HR01", "app": "unknown_setup.exe", "action": "Blocked", "hash": "b7c1...2e45" },
+    { "id": 3, "time": "19:35", "device": "WORKSTATION-DEV", "app": "torrent.exe", "action": "Blocked", "hash": "c9d4...1f67" },
+    { "id": 4, "time": "19:21", "device": "LAPTOP-EXEC01", "app": "suspicious.dll", "action": "Blocked", "hash": "d2e5...3a89" },
+    { "id": 5, "time": "19:15", "device": "DESKTOP-HR01", "app": "game_crack.exe", "action": "Blocked", "hash": "e4f6...5b12" }
+  ],
+  "settings": {
+    "orgName": "Niels Tech ApS",
+    "defaultMode": "Enforce",
+    "learningPeriodDays": 7
+  }
+}
